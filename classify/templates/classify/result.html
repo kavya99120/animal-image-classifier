@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+
+    {% if pred_class and prob %}
+        <p>Predicted Class: {{ pred_class }}</p>
+        <p>Probability: {{ prob }}%</p>
+    
+    {% else %}
+        <p>No prediction was made.</p>
+    {% endif %}
+    {% if is_low %}
+        <p>but not too accurate as the Probability less than is 50</p>
+    {% endif %}
+    <a href="/">Upload another image</a>
+</body>
+</html>
